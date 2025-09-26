@@ -1,0 +1,6 @@
+[filesystem "JetBrains s.r.o.|21.0.7|/dev/nvme1n1p3"]
+	timestampResolution = 83313 nanoseconds
+	minRacyThreshold = 0 nanoseconds
+[filesystem "JetBrains s.r.o.|21.0.8|/dev/nvme1n1p3"]
+	timestampResolution = 6157 nanoseconds
+	minRacyThreshold = 0 nanoseconds

@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "servers": {
+    "https://vendor": {
+      "bundle_name": "hoppscotch",
+      "version": "0.1.0",
+      "created_at": "2025-07-23T07:47:44.700010633Z",
+      "last_accessed": "2025-07-23T07:47:44.700011234Z"
+    }
+  }
+}

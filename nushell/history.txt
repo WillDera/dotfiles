@@ -1,0 +1,7 @@
+z 
+cd /home/will/Downloads/
+open back-data.db
+open back-data.db | query db "select * from kds_tickets"
+exit
+help
+exit

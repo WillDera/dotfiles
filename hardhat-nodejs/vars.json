@@ -1,0 +1,23 @@
+{
+  "_format": "hh-vars-1",
+  "vars": {
+    "MASTER_ADDRESS": {
+      "value": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266"
+    },
+    "OWNER_ADDRESS": {
+      "value": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8"
+    },
+    "ETHERSCAN_API_KEY": {
+      "value": "VXVSMNG8M7TIKTGKP3WFEVMQB3C5IM7P4A"
+    },
+    "CELOSCAN_API_KEY": {
+      "value": "BK2YT4UJ9DIT2GDVCI7KHN45EA9U5TJYKN"
+    },
+    "DEPLOYER_PK": {
+      "value": "0x5de4111afa1a4b94908f83103eb1f1706367c2e68ca870fc3fb9a804cdab365a"
+    },
+    "OWNER_MNEMONIC": {
+      "value": "stage clog pudding stomach absorb sausage decade seed afford fine ridge invest"
+    }
+  }
+}

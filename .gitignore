@@ -1,0 +1,79 @@
+# Cache and temporary files
+**/cache/
+**/Cache/
+**/*.cache
+**/tmp/
+**/temp/
+**/logs/
+**/log/
+
+# Application specific data and state
+**/chromium/
+**/Code/
+**/Cursor/
+**/Slack/
+**/VirtualBox/
+**/Docker Desktop/
+**/Insomnia/
+**/MongoDB Compass/
+**/ObinsKit/
+**/balenaEtcher/
+**/cef_user_data/
+**/configstore/
+**/idriveforlinux/
+**/ngrok/
+
+# Session and runtime data
+**/gnome-session/
+**/pulse/
+**/ibus/
+**/enchant/
+
+# Large files and binaries
+**/*.log
+**/*.pid
+**/*.sock
+**/background
+
+# System and desktop environment specific
+**/dconf/
+**/mimeapps.list
+**/monitors.xml*
+**/user-dirs.*
+**/xdg-terminals.list
+**/GNOME-xdg-terminals.list
+**/gnome-initial-setup-done
+**/.gsd-keyboard.settings-ported
+
+# Editor and IDE specific
+**/.wrangler/
+**/kate*rc
+**/kate-externaltoolspluginrc
+
+# Development tools that store sensitive data
+**/act/
+**/gh/
+**/jj/
+**/github-copilot/
+
+# Empty directories
+**/.git/
+
+# Other
+**/fish/fish_history
+**/fish/fish_history.*
+**/atuin/history.db
+
+# Development tools and applications
+**/go/
+**/enlisted/
+**/JetBrains/
+**/libreoffice/
+**/libvirt
+**/menus
+**/gcloud
+**/NvChad
+
+
+**/org.*
+**waybar/waybar

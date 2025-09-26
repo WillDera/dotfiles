@@ -1,0 +1,31 @@
+
+# Background image with blur and dim
+image=/home/will/Pictures/Wallpapers/space_jelly.jpg
+color=000000   # fallback if no image
+scaling=fill
+
+# Indicator (circle around password entry)
+indicator-radius=120
+indicator-thickness=10
+
+inside-color=00000088
+inside-clear-color=ff0000cc
+inside-ver-color=005577cc
+inside-wrong-color=cc3333cc
+
+ring-color=33cc33cc
+ring-clear-color=ff0000cc
+ring-ver-color=3388ffcc
+ring-wrong-color=ff3333cc
+
+# Text colors
+text-color=ffffffff
+text-clear-color=ffffffff
+text-ver-color=ffffffff
+text-wrong-color=ffffffff
+
+# Separator line
+separator-color=00000000
+
+# Clock (not as fancy as swaylock-effects, but possible)
+show-failed-attempts

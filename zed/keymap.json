@@ -1,0 +1,53 @@
+[
+  {
+    "context": "VimControl && !menu",
+    "bindings": {
+      // put key-bindings here if you want them to work in normal & visual mode
+      "shift-k": "editor::Hover",
+      "space a": "editor::ToggleCodeActions",
+      "space l r": "editor::Rename",
+      "space l shift-r": "project_panel::Rename",
+      "space l d": "diagnostics::Deploy",
+      "space f f": "file_finder::Toggle",
+      "space s t": "pane::DeploySearch",
+      "space e": "project_panel::ToggleFocus",
+      "space /": "vim::ToggleComments",
+      "space c": "pane::CloseActiveItem",
+      "ctrl-l": "workspace::ActivatePaneRight",
+      "ctrl-h": "workspace::ActivatePaneLeft",
+      "ctrl-j": "workspace::ActivatePaneDown",
+      "ctrl-k": "workspace::ActivatePaneUp",
+      "tab": "pane::ActivateNextItem",
+      "shift-tab": "pane::ActivatePreviousItem",
+      "space g d v": "editor::GoToDefinitionSplit",
+      "alt-d": "editor::SelectNext",
+      "alt-shift-d": "editor::SelectPrevious"
+    }
+  },
+  {
+    "context": "vim_mode == insert",
+    "bindings": {
+      // "j j": "vim::NormalBefore"
+    }
+  },
+  {
+    "context": "EmptyPane || SharedScreen",
+    "bindings": {
+      // put key-bindings here (in addition to above) if you want them to
+      // work when no editor exists
+      // "space f": "file_finder::Toggle"
+    }
+  },
+  {
+    "context": "Editor && !menu",
+    "bindings": {
+      // "ctrl-c": "editor::Copy", // vim default: return to normal mode
+      // "ctrl-x": "editor::Cut", // vim default: decrement
+      // "ctrl-v": "editor::Paste", // vim default: visual block mode
+      // "ctrl-y": "editor::Undo", // vim default: line up
+      // "ctrl-f": "buffer_search::Deploy", // vim default: page down
+      // "ctrl-o": "workspace::Open", // vim default: go back
+      // "ctrl-a": "editor::SelectAll" // vim default: increment
+    }
+  }
+]

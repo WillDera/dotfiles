@@ -1,0 +1,165 @@
+* {
+    font-family: JetbrainsMono Nerd Font;
+    font-size: 10px;
+    min-height: 0;
+    padding-right: 2px;
+    padding-left: 2px;
+    padding-bottom: 0px;
+}
+
+#waybar {
+    background: transparent;
+    color: #c6d0f5;
+    margin: 2px 2px;
+}
+
+/* === LEFT SIDE MODULES === */
+#custom-uptime,
+#workspaces,
+#window,
+#pulseaudio {
+    background-color: #101010;
+    padding: 4px 8px; /* medium size */
+    margin: 3px 2px;
+    border-radius: 5px;
+}
+
+#window {
+    color: #c6d0f5;
+    font-style: italic;
+    font-family: "Fira Code Nerd Font";
+}
+
+#workspaces {
+    margin-left: 2px;
+}
+
+#workspaces button {
+    color: #babbf1;
+    border-radius: 4px;
+    padding: 3px 6px; /* slightly bigger buttons */
+}
+
+#workspaces button.active {
+    color: #99d1db;
+}
+
+#workspaces button:hover {
+    background: #1e1e1e;
+    border: 0px solid transparent;
+}
+
+button {
+    background: transparent;
+}
+
+/* === CENTER MODULES === */
+#clock,
+#custom-weather,
+#custom-music,
+#keyboard-state {
+    background-color: #101010;
+    padding: 4px 8px;
+    margin: 3px 2px;
+    border-radius: 5px;
+}
+
+#clock {
+    color: #8caaee;
+}
+
+#custom-weather {
+    color: #8caaee;
+}
+
+#custom-music {
+    color: #ca9ee6;
+}
+
+/* === RIGHT SIDE MODULES === */
+#backlight,
+#battery,
+#network,
+#cpu,
+#custom-docker,
+#tray,
+#memory,
+#custom-power,
+#custom-clipboard,
+#custom-bluetooth,
+#custom-updates {
+    background-color: #101010;
+    padding: 4px 8px;
+    margin: 3px 2px;
+    border-radius: 5px;
+}
+
+/* Battery states */
+#battery {
+    color: #a6d189;
+}
+
+#battery.charging {
+    color: #a6d189;
+}
+
+#battery.warning:not(.charging) {
+    color: #e78284;
+}
+
+/* Specific colors */
+#backlight {
+    color: #e5c890;
+}
+
+#pulseaudio {
+    color: #ea999c;
+}
+
+#custom-docker {
+    color: #85c1dc;
+}
+
+#custom-docker.docker-none {
+    color: #737994;
+}
+
+#custom-docker.docker-error {
+    color: #e78284;
+}
+
+/* Weather states */
+#custom-weather.clear {
+    color: #e5c890;
+}
+
+#custom-weather.cloud {
+    color: #99d1db;
+}
+
+#custom-weather.rain {
+    color: #8caaee;
+}
+
+#custom-weather.snow {
+    color: #c6d0f5;
+}
+
+#custom-weather.thunder {
+    color: #ca9ee6;
+}
+
+#custom-weather.fog {
+    color: #b0b4bc;
+}
+
+#custom-weather.error {
+    color: #e78284;
+}
+
+/* === POWER BUTTON FIX === */
+#custom-power {
+    color: #e78284;
+    margin: 3px 2px;
+    padding: 4px 16px;
+}

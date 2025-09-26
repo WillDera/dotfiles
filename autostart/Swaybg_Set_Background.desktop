@@ -1,0 +1,7 @@
+[Desktop Entry]
+Hidden=true
+Name=Swaybg Set Background
+Comment=
+Terminal=false
+Exec=swaybg -i /home/will/Pictures/Wallpapers/space_jelly.jpg
+Type=Application

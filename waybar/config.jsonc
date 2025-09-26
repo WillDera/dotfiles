@@ -1,0 +1,196 @@
+{
+  "layer": "top",
+  "position": "top",
+  "height": 20,
+  "spacing": 4,
+
+  "modules-left": [
+    // "custom/uptime",
+    "niri/workspaces",
+    "niri/window",
+    "pulseaudio",
+    "backlight",
+  ],
+  "modules-center": ["clock", "keyboard-state", "custom/music"],
+  "modules-right": [
+    "battery",
+    "network",
+    "cpu",
+    "memory",
+    "custom/bluetooth",
+    "custom/clipboard",
+    "custom/docker",
+    "custom/updates",
+    "custom/power",
+  ],
+
+  // Workspaces (Niri)
+  "niri/workspaces": {
+    // "format": "{name}: {icon}",
+    "format": "{icon}",
+    "format-icons": {
+      "focused": "",
+      "default": "",
+    },
+  },
+
+  // Tray
+  "tray": {
+    "icon-size": 16,
+    "spacing": 10,
+  },
+
+  // Music (playerctl instead of MPD for flexibility)
+  "custom/music": {
+    "format": "  {}",
+    "escape": true,
+    "interval": 5,
+    "tooltip": false,
+    "exec": "playerctl metadata --format='{{ artist }} - {{ title }}'",
+    "on-click": "playerctl play-pause",
+    "max-length": 50,
+  },
+
+  // Clock
+  "clock": {
+    "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>",
+    "format": "{:%d/%m/%Y - %H:%M:%S}",
+    "interval": 1,
+  },
+
+  // Network
+  // "network": {
+  //   "format-wifi": "󰤢 {essid} {bandwidthDownBits}",
+  //   "format-ethernet": "󰈀 {ipaddr}",
+  //   "format-disconnected": "󰤠 No Network",
+  //   "interval": 5,
+  //   "tooltip": true,
+  // },
+
+  // CPU
+  "cpu": {
+    "interval": 1,
+    "format": " {icon0}{icon1}{icon2}{icon3} {usage:>2}%",
+    "format-icons": ["▁", "▂", "▃", "▄", "▅", "▆", "▇", "█"],
+  },
+
+  // Memory
+  "memory": {
+    "interval": 30,
+    "format": "  {used:0.1f}G/{total:0.1f}G",
+  },
+
+  // Temperature
+  "temperature": {
+    "critical-threshold": 80,
+    "format": "{temperatureC}°C {icon}",
+    "format-icons": ["", "", ""],
+  },
+
+  // Backlight
+  "backlight": {
+    "format": "{percent}% {icon}",
+    "format-icons": ["", "", "", "", "", "", "", "", ""],
+  },
+
+  // Battery
+  "battery": {
+    "states": {
+      "good": 95,
+      "warning": 30,
+      "critical": 15,
+    },
+    "format": "{capacity}% {icon}",
+    "format-charging": "{capacity}% ",
+    "format-plugged": "{capacity}% ",
+    "format-icons": ["", "", "", "", ""],
+  },
+
+  // Pulseaudio
+  "pulseaudio": {
+    "format": "{icon} {volume}%",
+    "format-muted": "",
+    "format-icons": {
+      "default": ["", "", ""],
+    },
+    "on-click": "pavucontrol",
+  },
+
+  // Uptime
+  "custom/uptime": {
+    "format": "{}",
+    "interval": 1600,
+    "exec": "sh -c '(uptime -p)'",
+  },
+
+  // Docker stats
+  "custom/docker": {
+    "format": "{}",
+    "return-type": "json",
+    "interval": 10,
+    "exec": "$HOME/.config/waybar/scripts/docker-stats/docker-stats",
+    "tooltip": true,
+  },
+
+  // Weather
+  "custom/weather": {
+    "format": "{}",
+    "tooltip": true,
+    "interval": 1800,
+    "exec": "$HOME/.config/waybar/scripts/weather-stats/weather-stats",
+    "return-type": "json",
+  },
+
+  // Lock button
+  "custom/lock": {
+    "format": "",
+    "tooltip": "Lock Screen",
+    "on-click": "swaylock", // or swaylock-effects if you prefer
+  },
+
+  // Power menu
+  "custom/power": {
+    "tooltip": false,
+    "on-click": "wlogout &",
+    "format": "⏻",
+  },
+
+  "custom/bluetooth": {
+    "format": " {}", // bluetooth icon
+    "tooltip": true,
+    "interval": 10, // refresh every 10s
+    "exec": "~/.config/waybar/scripts/bluetooth-status.sh",
+    "on-click": "~/.config/waybar/scripts/bluetooth-menu.sh",
+  },
+
+  "network": {
+    "format-wifi": "󰤢 {essid} {bandwidthDownBits}",
+    "format-ethernet": "󰈀 {ipaddr}",
+    "format-disconnected": "󰤠  No Network",
+    "interval": 5,
+    "tooltip": true,
+    "on-click": "~/.config/waybar/scripts/wifi-menu.sh",
+  },
+
+  "custom/clipboard": {
+    "format": "",
+    "tooltip": "Clipboard Manager",
+    "on-click": "~/.config/waybar/scripts/clipboard-menu.sh",
+  },
+
+  "keyboard-state": {
+    "numlock": true,
+    "capslock": true,
+    "format": "{name} {icon}",
+    "format-icons": {
+      "locked": "",
+      "unlocked": "",
+    },
+  },
+
+  "custom/updates": {
+    "format": "{}",
+    "interval": 3600,
+    "exec": "dnf check-update | wc -l | awk '{print $1\" updates\"}'",
+  },
+}

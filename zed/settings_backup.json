@@ -1,0 +1,94 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run the `open default settings` command
+// from the command palette or from `Zed` application menu.
+{
+  "agent": {
+    "always_allow_tool_actions": true,
+    "default_profile": "write",
+    "model_parameters": [],
+    "default_model": {
+      "provider": "zed.dev",
+      "model": "claude-sonnet-4"
+    },
+    "version": "2"
+  },
+  "icon_theme": "Zed (Default)",
+  "features": {
+    "edit_prediction_provider": "zed"
+  },
+  "project_panel": {
+    "dock": "left"
+  },
+  "vim_mode": true,
+  "telemetry": {
+    "diagnostics": false,
+    "metrics": false
+  },
+  "ui_font_size": 14,
+  "ui_font_family": "Iosevka Nerd Font",
+  "current_line_highlight": "gutter",
+  // "buffer_font_family": "FiraCode Nerd Font", // -> ~> <= =>
+  "buffer_font_family": "Iosevka Nerd Font",
+  "buffer_font_size": 13,
+  "buffer_line_height": {
+    "custom": 1.3
+  },
+  "relative_line_numbers": true,
+  "cursor_blink": false,
+  "scrollbar": {
+    "show": "never"
+  },
+  "gutter": {
+    "breakpoints": false,
+    "line_numbers": true,
+    "code_actions": false,
+    "runnables": false,
+    "folds": true
+  },
+  "terminal": {
+    "font_family": "FiraCode Nerd Font",
+    "font_size": 12,
+    "line_height": {
+      "custom": 1.4
+    }
+  },
+  "theme": {
+    "mode": "system",
+    "light": "One Light",
+    "dark": "Kanagawa Dragon"
+  },
+  "autosave": {
+    "after_delay": {
+      "milliseconds": 2000
+    }
+  },
+  "inlay_hints": {
+    "enabled": false,
+    "show_background": false
+  },
+
+  // Git
+
+  // Kernel
+  "jupyter": {
+    "kernel_selections": {
+      "python": "Python 3",
+      "typescript": "deno",
+      "julia": "Julia"
+    }
+  },
+
+  "lsp": {
+    "dart": {
+      "binary": {
+        "path": "/usr/local/bin/flutter/bin/dart",
+        "arguments": ["language-server", "--protocol=lsp"]
+      }
+    }
+  }
+}

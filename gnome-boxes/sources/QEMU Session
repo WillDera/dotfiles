@@ -1,0 +1,14 @@
+[source]
+name=QEMU Session
+type=libvirt
+uri=qemu+unix:///session
+save-on-quit=true
+
+[display 515cd27a-a41c-4cc8-8200-3a1584f7e20c]
+last-seen-name=xubuntu-24
+uuid=515cd27a-a41c-4cc8-8200-3a1584f7e20c
+acceleration-3d=false
+run-in-bg=true
+access-last-time=1744638347997330
+access-ntimes=2
+access-total-time=946
